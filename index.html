@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce Cart System</title>
+  <style></style>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1 id="greeting">Welcome to MyStore</h1>
+
+  <!-- Font Preference -->
+  <label for="fontSelect">Choose Font (session only):</label><br>
+  <select id="fontSelect">
+    <option value="Arial">Arial</option>
+    <option value="Times New Roman">Times New Roman</option>
+    <option value="Courier New">Courier New</option>
+  </select>
+
+  <!-- Currency Preference -->
+  <p>
+    <label for="currencySelect">Preferred Currency:</label><br>
+    <select id="currencySelect">
+        <option value="ZAR">ZAR</option>
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+    </select>
+  </p>
+
+  <!-- Product Catalog -->
+  <div class="catalog">
+    <h2>Product Catalog</h2>
+    <div class="product">
+        <img src="images/desktop_pc.png" alt="">
+      <p>Lenovo Think Vision</p><div>R4500</div>
+      <button class="btn-add" onclick="addToCart('Lenovo Think Vision', 4500)">Add to Cart</button>
+    </div>
+     <div class="product">
+        <img src="images/monitor.png" alt="">
+      <p>LG Monitor 27inch</p><div>R4699</div>
+      <button class="btn-add" onclick="addToCart('LG Monitor 27\'\'', 4699)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/webcam.png" alt="">
+      <p>Logic Webcam(720p)</p><div>R379</div>
+      <button class="btn-add" onclick="addToCart('Logic Webcam', 379)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/headphones.png" alt="">
+      <p>Sony Headphones</p><div>R299</div>
+      <button class="btn-add" onclick="addToCart('Sony Headphones', 299)">Add to Cart</button>
+    </div>
+    <br>
+    <div class="product">
+        <img src="images/External_Hdd.png" alt="">
+      <p>WD External Hdd 1TB</p><div>R999</div>
+      <button class="btn-add" onclick="addToCart('WD External Hdd 1TB', 999)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/wifi_router.png" alt="">
+      <p>Smart-Dual Wi-Fi Router</p><div>R1499</div>
+      <button class="btn-add" onclick="addToCart('Smart-Dual Wi-Fi Router', 1499)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/printer.png" alt="">
+      <p>Epson Laser Printer</p><div>R2499</div>
+      <button class="btn-add" onclick="addToCart('Epson Laser Printer', 2499)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/laptops.png" alt="">
+      <p>HP ProBook Core i5</p><div>R8599</div>
+      <button class="btn-add" onclick="addToCart('HP ProBook Core i5', 8599)">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Shopping Cart -->
+  <div class="cart">
+    <!-- Login -->
+    <div class="user-login">
+        <label for="username">Enter your name:</label><br>
+        <input type="text" id="username" placeholder="Enter your name"><br>
+        <button onclick="setUser()">Login</button>
+    </div>
+    <hr>
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <p class="total">Total: R<span id="totalPrice">0</span></p>
+    <button class="btn-clear" onclick="clearCart()">Clear Cart</button>
+  </div>
+
+  <!-- Cached Resources Notice -->
+  <p class="cached">Product images and styles are cached for faster loading.</p>
+
+  <script src="onlinestore.js"></script>
+  
+  <script></script>
+</body>
+</html>
